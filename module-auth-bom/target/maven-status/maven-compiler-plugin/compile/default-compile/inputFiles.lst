@@ -1,0 +1,16 @@
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\entity\UserRole.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\service\impl\UserDetailsServiceImpl.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\security\JwtAuthenticationEntryPoint.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\repository\UserRepository.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\dto\UserRoleDTO.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\security\JwtTokenProvider.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\dto\UserDTO.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\security\JwtAccessDeniedHandler.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\service\AuthService.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\dto\RegisterRequest.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\service\impl\AuthServiceImpl.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\repository\UserRoleRepository.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\config\SecurityConfig.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\security\JwtAuthenticationFilter.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\dto\LoginRequest.java
+C:\Users\ADMIN\Desktop\FTECHBE\module-auth-bom\src\main\java\com\ftech\auth\entity\User.java

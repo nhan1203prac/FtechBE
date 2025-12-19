@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/module-auth/module-auth.iml" filepath="$PROJECT_DIR$/module-auth/module-auth.iml" />
+      <module fileurl="file://$PROJECT_DIR$/module-dmdc/module-dmdc.iml" filepath="$PROJECT_DIR$/module-dmdc/module-dmdc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/module-qtht/module-qtht.iml" filepath="$PROJECT_DIR$/module-qtht/module-qtht.iml" />
+      <module fileurl="file://$PROJECT_DIR$/untitled.iml" filepath="$PROJECT_DIR$/untitled.iml" />
+    </modules>
+  </component>
+</project>
