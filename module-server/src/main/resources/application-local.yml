@@ -1,0 +1,81 @@
+
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ftech
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 10
+      keepalive-time: 30000
+      max-lifetime: 1800000
+      connection-timeout: 30000
+      connection-test-query: SELECT 1
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: ${SHOW_SQL:false}
+    properties:
+      hibernate:
+        default_schema: ${DB_SCHEMA:public}
+        jdbc:
+          batch_size: 30
+
+  #spring:
+  #  datasource:
+  #    url: jdbc:postgresql://localhost:5432/ftech
+  #    username: postgres
+  #    password: admin
+  #    hikari:
+  #      maximum-pool-size: 5
+  #      minimum-idle: 2
+
+  # JPA Configuration
+  #  jpa:
+  #    hibernate:
+  #      ddl-auto: update
+  #    properties:
+  #      hibernate:
+  #        dialect: org.hibernate.dialect.PostgreSQLDialect
+  #        format_sql: true
+  #        show_sql: true
+  #        batch_size: 10
+
+  # Redis
+  #  redis:
+  #    host: localhost
+  #    port: 6379
+  #    password: redis123!
+
+  # Mail (MailHog for local)
+  mail:
+    host: localhost
+    port: 1025
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+
+# Feature flags for local development
+features:
+  security:
+    enabled: true
+    csrf: false
+  cache:
+    enabled: false
+  audit:
+    enabled: true
+  rate-limit:
+    enabled: false
+#
+## Logging
+logging:
+  level:
+    com.ftech: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql: TRACE
+    org.springframework.transaction: DEBUG
