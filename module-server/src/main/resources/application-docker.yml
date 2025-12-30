@@ -1,0 +1,62 @@
+# ============================================
+# DOCKER ENVIRONMENT CONFIGURATION
+# ============================================
+spring:
+  # Database (Docker Compose services)
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST}:${POSTGRES_PORT}/${POSTGRES_DB}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 10
+      keepalive-time: 30000
+      max-lifetime: 1800000
+      connection-timeout: 30000
+      connection-test-query: SELECT 1
+
+  # JPA
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: ${SHOW_SQL:false}
+    properties:
+      hibernate:
+        default_schema: ${DB_SCHEMA:public}
+        jdbc:
+          batch_size: 30
+server:
+  servlet:
+    context-path: /api
+  # Redis (Docker service)
+#  redis:
+#    host: redis
+#    port: 6379
+#    password: ${REDIS_PASSWORD}
+#    timeout: 2000ms
+#    lettuce:
+#      pool:
+#        max-active: 8
+#        max-idle: 8
+#        min-idle: 0
+
+  # Mail (MailHog in Docker)
+  mail:
+    host: mailhog
+    port: 1025
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+    display-request-duration: true
+  show-actuator: true
